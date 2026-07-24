@@ -144,6 +144,7 @@ zhinengti1/
 ## 推荐查看入口
 
 - 项目简历稿：[RESUME_PROJECT.md](RESUME_PROJECT.md)
+- 求职材料中文版：[求职材料_中文版.md](求职材料_中文版.md)
 - 作品集说明：[PORTFOLIO_RUNBOOK.md](PORTFOLIO_RUNBOOK.md)
 - 训练说明：[TRAINING_RUNBOOK.md](TRAINING_RUNBOOK.md)
 - Demo 话术：[DEMO_RUNBOOK.md](DEMO_RUNBOOK.md)
