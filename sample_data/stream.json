@@ -1,0 +1,102 @@
+[
+  {
+    "camera_id": "cam-site-01",
+    "scene": "construction_site",
+    "timestamp": "2026-07-20T09:00:00+08:00",
+    "frame_id": 1001,
+    "roi": [
+      {
+        "name": "work_area",
+        "points": [[120, 80], [980, 80], [980, 640], [120, 640]]
+      }
+    ],
+    "observations": [
+      {
+        "class": "person",
+        "bbox": [120, 210, 240, 520],
+        "score": 0.99
+      },
+      {
+        "class": "helmet",
+        "bbox": [140, 205, 190, 250],
+        "score": 0.88
+      }
+    ]
+  },
+  {
+    "camera_id": "cam-site-01",
+    "scene": "construction_site",
+    "timestamp": "2026-07-20T09:00:20+08:00",
+    "frame_id": 1002,
+    "roi": [
+      {
+        "name": "work_area",
+        "points": [[120, 80], [980, 80], [980, 640], [120, 640]]
+      }
+    ],
+    "observations": [
+      {
+        "class": "person_without_helmet",
+        "bbox": [320, 200, 450, 535],
+        "score": 0.96
+      }
+    ]
+  },
+  {
+    "camera_id": "cam-site-01",
+    "scene": "construction_site",
+    "timestamp": "2026-07-20T09:00:45+08:00",
+    "frame_id": 1003,
+    "roi": [
+      {
+        "name": "work_area",
+        "points": [[120, 80], [980, 80], [980, 640], [120, 640]]
+      }
+    ],
+    "observations": [
+      {
+        "class": "person_without_helmet",
+        "bbox": [330, 205, 455, 538],
+        "score": 0.95
+      }
+    ]
+  },
+  {
+    "camera_id": "cam-site-01",
+    "scene": "construction_site",
+    "timestamp": "2026-07-20T09:02:00+08:00",
+    "frame_id": 1004,
+    "roi": [
+      {
+        "name": "work_area",
+        "points": [[120, 80], [980, 80], [980, 640], [120, 640]]
+      }
+    ],
+    "observations": [
+      {
+        "class": "person_without_helmet",
+        "bbox": [350, 215, 470, 540],
+        "score": 0.97
+      }
+    ]
+  },
+  {
+    "camera_id": "cam-gate-01",
+    "scene": "entrance",
+    "timestamp": "2026-07-20T09:03:00+08:00",
+    "frame_id": 2001,
+    "roi": [
+      {
+        "name": "gate_area",
+        "points": [[50, 50], [850, 50], [850, 600], [50, 600]]
+      }
+    ],
+    "observations": [
+      {
+        "class": "person_without_helmet",
+        "bbox": [180, 200, 300, 500],
+        "score": 0.99
+      }
+    ]
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "classes": [
+    "with_helmet",
+    "without_helmet"
+  ],
+  "summary": {
+    "splits": {
+      "train": 16,
+      "val": 1,
+      "test": 7
+    },
+    "class_instances": {
+      "without_helmet": 11,
+      "with_helmet": 15
+    },
+    "images_total": 24
+  },
+  "items": [
+    {
+      "file_name": "sh17_00027.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/1018565/pexels-photo-1018565.jpeg",
+      "objects": 3,
+      "classes": "without_helmet,without_helmet,without_helmet"
+    },
+    {
+      "file_name": "sh17_00028.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/1018568/pexels-photo-1018568.jpeg",
+      "objects": 3,
+      "classes": "with_helmet,without_helmet,with_helmet"
+    },
+    {
+      "file_name": "sh17_00016.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10040012/pexels-photo-10040012.jpeg",
+      "objects": 2,
+      "classes": "with_helmet,without_helmet"
+    },
+    {
+      "file_name": "sh17_00030.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10202865/pexels-photo-10202865.jpeg",
+      "objects": 2,
+      "classes": "with_helmet,with_helmet"
+    },
+    {
+      "file_name": "sh17_00035.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10307257/pexels-photo-10307257.jpeg",
+      "objects": 2,
+      "classes": "without_helmet,with_helmet"
+    },
+    {
+      "file_name": "sh17_00037.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10341095/pexels-photo-10341095.jpeg",
+      "objects": 2,
+      "classes": "without_helmet,without_helmet"
+    },
+    {
+      "file_name": "sh17_00007.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/162564/gardener-worker-gardening-machinery-162564.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00011.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10039988/pexels-photo-10039988.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00013.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10039997/pexels-photo-10039997.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00014.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10040003/pexels-photo-10040003.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00015.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10040011/pexels-photo-10040011.jpeg",
+      "objects": 1,
+      "classes": "without_helmet"
+    },
+    {
+      "file_name": "sh17_00017.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10045513/pexels-photo-10045513.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00019.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10088317/pexels-photo-10088317.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00021.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10110710/pexels-photo-10110710.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00025.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10130754/pexels-photo-10130754.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00033.jpeg",
+      "split": "train",
+      "url": "https://images.pexels.com/photos/10257405/pexels-photo-10257405.jpeg",
+      "objects": 1,
+      "classes": "with_helmet"
+    },
+    {
+      "file_name": "sh17_00038.jpeg",
+      "split": "val",
+      "url": "https://images.pexels.com/photos/10341096/pexels-photo-10341096.jpeg",
+      "objects": 1,
+      "classes": "without_helmet"
+    },
+    {
+      "file_name": "sh17_00043.jpeg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/10341108/pexels-photo-10341108.jpeg",
+      "objects": 1,
+      "classes": "without_helmet"
+    },
+    {
+      "file_name": "sh17_00000.jpg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/2469/building-construction-building-site-constructing.jpg",
+      "objects": 0,
+      "classes": ""
+    },
+    {
+      "file_name": "sh17_00001.jpeg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/162540/career-firefighter-relaxing-job-162540.jpeg",
+      "objects": 0,
+      "classes": ""
+    },
+    {
+      "file_name": "sh17_00002.jpeg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/158011/carrying-on-head-indian-farm-worker-158011.jpeg",
+      "objects": 0,
+      "classes": ""
+    },
+    {
+      "file_name": "sh17_00003.jpeg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg",
+      "objects": 0,
+      "classes": ""
+    },
+    {
+      "file_name": "sh17_00004.jpeg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/159358/construction-site-build-construction-work-159358.jpeg",
+      "objects": 0,
+      "classes": ""
+    },
+    {
+      "file_name": "sh17_00005.jpeg",
+      "split": "test",
+      "url": "https://images.pexels.com/photos/159375/construction-site-build-construction-work-159375.jpeg",
+      "objects": 0,
+      "classes": ""
+    }
+  ]
+}

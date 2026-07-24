@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local tools and caches
+.cache/
+.ultralytics/
+Ultralytics/
+
+# Runtime outputs
+output/
+output_real/
+*.db
+*.cache
+
+# Large generated datasets
+datasets/helmet_resume_dataset/
+datasets/sh17_pseudo_helmet_keyword/
+datasets/sh17_pseudo_medium/
+datasets/sh17_pseudo_helmet_500/images/
+datasets/sh17_pseudo_helmet_500/labels/
+
+# Training artifacts
+training_runs/*/weights/
+training_runs/*/predictions/
+training_runs/*/test_eval/
+training_runs/*/train_batch*.jpg
+training_runs/*/val_batch*.jpg
+training_runs/*/labels.jpg
+training_runs/*/results.csv
+
+# Model cache
+models/**/.cache/
+
+# OS files
+Thumbs.db
+.DS_Store

@@ -1,0 +1,13 @@
+{
+  "run_dir": "D:\\shuziren\\zhinengti1\\training_runs\\sh17_pseudo_500_resume",
+  "best_weights": "D:\\shuziren\\zhinengti1\\training_runs\\sh17_pseudo_500_resume\\weights\\best.pt",
+  "exported_weights": "D:\\shuziren\\zhinengti1\\models\\helmet_resume_pseudo500_best.pt",
+  "test_metrics": {
+    "metrics/precision(B)": 0.49297392175324073,
+    "metrics/recall(B)": 0.5598514322036129,
+    "metrics/mAP50(B)": 0.5003016542286002,
+    "metrics/mAP50-95(B)": 0.32518162823928387,
+    "fitness": 0.32518162823928387
+  },
+  "prediction_dir": "D:\\shuziren\\zhinengti1\\training_runs\\sh17_pseudo_500_resume\\predictions"
+}

@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>安防智能体 Dashboard</title>
+    <link rel="stylesheet" href="/dashboard/styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Security Agent MVP</p>
+          <h1>安防智能体本地演示面板</h1>
+          <p class="subhead">把检测图、告警图、日报摘要、运行记录和事件分布集中到一个页面里，适合课堂演示、答辩讲解和简历项目展示。</p>
+        </div>
+        <div class="hero-note">
+          <p id="refresh-time">正在加载数据...</p>
+          <div class="hero-actions">
+            <button class="button" id="refresh-button" type="button">刷新数据</button>
+            <a class="ghost-button" href="/api/summary" target="_blank" rel="noreferrer">查看原始 API</a>
+          </div>
+          <label class="toggle">
+            <input id="auto-refresh" type="checkbox" />
+            <span>每 30 秒自动刷新</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="stats" id="stats"></section>
+
+      <section class="two-col top-grid">
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>事件分布</h2>
+              <p>按事件类型汇总近期告警数量。</p>
+            </div>
+          </div>
+          <div class="breakdown-list" id="event-breakdown"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <div>
+              <h2>运行历史</h2>
+              <p>展示最近的流水线运行结果和所用检测后端。</p>
+            </div>
+          </div>
+          <div class="run-list" id="run-history"></div>
+        </section>
+      </section>
+
+      <section class="panel filters-panel">
+        <div class="panel-head">
+          <div>
+            <h2>筛选与导出</h2>
+            <p>按事件、相机和严重级别快速缩小范围，并导出当前筛选结果。</p>
+          </div>
+          <div class="panel-actions">
+            <button class="ghost-button" id="export-json" type="button">导出 JSON</button>
+            <button class="ghost-button" id="export-csv" type="button">导出 CSV</button>
+          </div>
+        </div>
+        <div class="filters">
+          <label class="filter-field">
+            <span>事件类型</span>
+            <select id="filter-event"></select>
+          </label>
+          <label class="filter-field">
+            <span>相机编号</span>
+            <select id="filter-camera"></select>
+          </label>
+          <label class="filter-field">
+            <span>严重级别</span>
+            <select id="filter-severity"></select>
+          </label>
+          <div class="filter-actions">
+            <button class="ghost-button" id="reset-filters" type="button">重置筛选</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>最近告警</h2>
+            <p id="alerts-caption">按时间倒序展示最近归档的事件。</p>
+          </div>
+        </div>
+        <div class="alerts" id="alerts"></div>
+      </section>
+
+      <section class="two-col">
+        <section class="panel">
+          <div class="panel-head">
+            <h2>日报摘要</h2>
+            <p>从 `output/daily` 自动读取。</p>
+          </div>
+          <div class="summary-list" id="daily-summaries"></div>
+        </section>
+
+        <section class="panel">
+          <div class="panel-head">
+            <h2>告警图片</h2>
+            <p>高亮展示触发事件的关键目标。</p>
+          </div>
+          <div class="image-grid compact" id="alert-images"></div>
+        </section>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <h2>检测图集</h2>
+          <p>每一帧的可视化检测输出。</p>
+        </div>
+        <div class="image-grid" id="detection-images"></div>
+      </section>
+    </main>
+
+    <dialog class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightbox-close" type="button" aria-label="关闭预览">×</button>
+      <img id="lightbox-image" alt="预览图片" />
+      <p id="lightbox-caption"></p>
+    </dialog>
+
+    <template id="stat-card-template">
+      <article class="stat-card">
+        <span class="stat-label"></span>
+        <strong class="stat-value"></strong>
+      </article>
+    </template>
+
+    <template id="alert-card-template">
+      <article class="alert-card">
+        <div class="alert-media"></div>
+        <div class="alert-body">
+          <div class="alert-meta"></div>
+          <h3 class="alert-title"></h3>
+          <p class="alert-summary"></p>
+          <div class="alert-tags"></div>
+          <div class="alert-links"></div>
+        </div>
+      </article>
+    </template>
+
+    <script src="/dashboard/app.js"></script>
+  </body>
+</html>

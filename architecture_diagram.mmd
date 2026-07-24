@@ -1,0 +1,9 @@
+%% 工单编号：CV-安防智能体V1-需求分析与拆解任务工单
+flowchart LR
+    Camera[摄像头 / 视频源] --> VAgent[视频采集 Agent]
+    VAgent --> DAgent[检测 Agent]
+    DAgent --> AAgent[告警 Agent]
+    AAgent --> Ops[安全管理员 / 值班人员]
+    AAgent --> RAgent[报告 Agent]
+    DAgent --> Store[(检测日志 / 截图)]
+    RAgent --> Store

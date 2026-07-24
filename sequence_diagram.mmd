@@ -1,0 +1,23 @@
+%% 工单编号：CV-安防智能体V1-需求分析与拆解任务工单
+sequenceDiagram
+    autonumber
+    participant C as 摄像头/视频源
+    participant V as 视频采集Agent
+    participant D as 检测Agent
+    participant A as 告警Agent
+    participant R as 报告Agent
+    participant U as 安全管理员
+
+    C->>V: 推送视频流
+    V->>V: 抽帧并附加场景元数据
+    V->>D: 发送帧消息(frame, camera_id, scene, roi)
+    D->>D: 执行目标检测与安全帽识别
+    D-->>A: 输出检测结果(detections, snapshot)
+    A->>A: 规则判断与重复告警抑制
+    alt 检测到未戴安全帽
+        A-->>U: 发送实时告警
+        A-->>R: 写入事件记录与截图
+        R->>R: 归档并更新日报摘要
+    else 未触发风险
+        A->>A: 记录监测日志
+    end

@@ -1,0 +1,8 @@
+path: D:/shuziren/zhinengti1/datasets/sh17_pseudo_helmet
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: with_helmet
+  1: without_helmet
