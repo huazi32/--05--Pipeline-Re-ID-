@@ -21,6 +21,11 @@ datasets/sh17_pseudo_helmet_keyword/
 datasets/sh17_pseudo_medium/
 datasets/sh17_pseudo_helmet_500/images/
 datasets/sh17_pseudo_helmet_500/labels/
+datasets/sh17_pseudo_helmet/
+datasets/sh17_pseudo_helmet_medium/
+datasets/sh17_pseudo_helmet_tiny/
+datasets/**/images/
+datasets/**/labels/
 
 # Training artifacts
 training_runs/*/weights/
@@ -30,9 +35,13 @@ training_runs/*/train_batch*.jpg
 training_runs/*/val_batch*.jpg
 training_runs/*/labels.jpg
 training_runs/*/results.csv
+training_runs/helmet_resume_finetune/
+training_runs/sh17_pseudo_medium_finetune/
 
 # Model cache
 models/**/.cache/
+models/helmet_resume_finetune/
+models/sh17_pseudo_medium_finetune/
 
 # OS files
 Thumbs.db
